@@ -11,6 +11,9 @@ Download, build and run Amazon Voice Service code and samples.  Wakeword can be 
 >
 > To repeat the test on a Mac with Node.js 18 or later, using your own `config.json`:
 > `bash legacy/avs-check.sh path/to/config.json --speech`
+>
+> Each run asks for a new code. To save the login and reuse it, add `--keep-login`. It is kept in `~/.config/avs/avs-check-login.json`,
+> unencrypted, and only your user can read it. Delete that file to forget it.
 
 ## Installation and execution scripts scripts
 `smart-screen` scripts that install and run an AVS SampleApp per [Alexa Smart Screen Install for Raspberry Pi](https://developer.amazon.com/en-US/docs/alexa/alexa-smart-screen-sdk/raspberry-pi.html)

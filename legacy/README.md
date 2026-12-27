@@ -8,7 +8,7 @@ Scripts that built and ran Amazon's AVS sample apps, plus a check of whether AVS
 | - | - |
 | alexa-smart-screen-voice-sdk-setup.sh, alexa-smart-screen-voice-sdk-run.sh | Build and run the AVS SampleApp using the smart screen instructions. No longer work |
 | alexa-voice-service-sdk-setup.sh, alexa-voice-service-sdk-run.sh | Older AVS sample app scripts |
-| avs-check.sh, avs-speech-test.mjs | Check an AVS product's login and connection. `--speech` also asks Alexa a question |
+| avs-check.sh, avs-speech-test.mjs | Check an AVS product's login and connection. `--speech` also asks Alexa a question. `--keep-login` saves the login, so later runs with it don't need a new code |
 
 ## create_custom_host.sh ##
 The default DNS name for a raspberry pi is `raspberrypi.local`  
