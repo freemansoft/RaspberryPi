@@ -1,6 +1,15 @@
 # RaspberryPi Scripts
 Various Raspberry Pi Scripts and programs. Some of these are [discussed on my blog](joe.blog.freemansoft.com)
 
+## Alexa Voice Service (AVS) ##
+Scripts that built and ran Amazon's AVS sample apps, plus a check of whether AVS still works. See [README-AVS.md](./README-AVS.md) for their current status.
+
+| script | purpose |
+| - | - |
+| alexa-smart-screen-voice-sdk-setup.sh, alexa-smart-screen-voice-sdk-run.sh | Build and run the AVS SampleApp using the smart screen instructions. No longer work |
+| alexa-voice-service-sdk-setup.sh, alexa-voice-service-sdk-run.sh | Older AVS sample app scripts |
+| avs-check.sh, avs-speech-test.mjs | Check an AVS product's login and connection. `--speech` also asks Alexa a question |
+
 ## create_custom_host.sh ##
 The default DNS name for a raspberry pi is `raspberrypi.local`  
 This is obviously an issue if you have more than on Raspberry Pi on your network.

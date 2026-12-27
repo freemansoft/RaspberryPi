@@ -1,5 +1,11 @@
 This project originally started as tooling to configure a Raspberry Pi Zero as an ethernet gadget to simplify Pi Zero software development. It now contains a couple realitively unrelated sets of tools
 
+> [!IMPORTANT]
+> **Looking for Alexa on a Raspberry Pi?** Use the [pi-zero-voice-assist](https://github.com/freemansoft/pi-zero-voice-assist) project instead.
+> It is a voice assistant that can pass requests to Alexa. The Alexa scripts in this repository are legacy, and the setup scripts no longer work.
+>
+> Read its [Alexa page](https://github.com/freemansoft/pi-zero-voice-assist/blob/main/docs/alexa.md) first. You need a Pi with 1 GB of memory or more, and an Alexa Voice Service product that you already registered. Most people don't have one.
+
 # ISSUES
 1. This restores the legacy default user. That is a security risk. Remove or replace userconf.txt to if you do not want this behavior.
 
@@ -26,7 +32,7 @@ The .sh scripts in this project should be available to you on your new Pi in /bo
 | -- | -- | -- |
 | [Enable SSH.  Enable Wifi Supplicant. ](./README-Provision-and-EtherGadget.md) | All - Fresh OS SD cards | OS Card Burning |
 | [Raspberry Pi Zero Ethernet Gadget - use networking over USB](./README-Provision-and-EtherGadget.md) | Raspberry Pi Zero - Fresh SD cards| OS Card Burning |
-| [AWS AVS SDK and Sample - Voice recognition using AVS - also Google](./avs/README.AVS.md) | Raspberry Pi 3 and up, Pi Zero | On the Pi |
+| [Legacy: AWS AVS SDK and Sample - Voice recognition using AVS - also Google](./legacy/README-AVS.md) | Raspberry Pi 3 and up, Pi Zero | On the Pi |
 | [Utilities including custom host names](./README-Utility-Scripts.md) | Machines with Networking | On the Pi |
 | [Utilities including wireless firewall restrictions](./README-Utility-Scripts.md) | Machines with wireless | On the Pi |
 | [Hacking Aircrack installation](./README-Utility-Scripts.md) | Machines with wireless | On the Pi |

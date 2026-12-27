@@ -17,7 +17,7 @@ fi
 # assumes in ~
 if [ ! -f "$HOME/sdk-folder/sdk-build/SampleApp/src/SampleApp" ] ;
 then
-    echo "Sample not built.  Have you run alexa-smartscreen-sdk-setup.sh"
+    echo "Sample not built.  Have you run alexa-smart-screen-voice-sdk-setup.sh"
     exit 1
 fi
 
